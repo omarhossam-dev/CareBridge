@@ -6,6 +6,10 @@
 
 ---
 
+[Submission Link 🌐](https://devpost.com/software/carebridge-84v1u6)
+
+---
+
 ## 🎯 What Is CareBridge?
 
 A **donation platform** connecting patients in need, verified hospitals, and donors worldwide.
